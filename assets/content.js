@@ -51,6 +51,24 @@ window.GEORGE = {
     { short: "Excellent workmanship", tag: "General jobs", text: "Excellent workmanship, on time and friendly." }
   ],
 
+  // Photo gallery ("My work"). To add a photo: put the file in assets/photos/
+  // and add a line like { src: "assets/photos/my-job.jpg", caption: "..." }.
+  // Names without a folder load from George's current site. wide: true = landscape tile.
+  gallery: [
+    { src: "light.jpg", caption: "Chandelier fitted", tag: "Electrical" },
+    { src: "tv-with-sound-bar.jpg", caption: "TV and soundbar on the wall, cables hidden", tag: "TV mounting" },
+    { src: "wooden-fireplace.jpg", caption: "Fireplace surround, built from scratch", tag: "Carpentry" },
+    { src: "cooker-hood-installation.jpg", caption: "Cooker hood swapped like-for-like", tag: "Kitchen" },
+    { src: "patio.jpg", caption: "Patio jet-washed", tag: "Outdoors", wide: true },
+    { src: "wardrobe.jpg", caption: "Wardrobe made to fit a sloped ceiling", tag: "Carpentry" },
+    { src: "blinds.jpg", caption: "Blinds fitted", tag: "Odd jobs" },
+    { src: "plumber1.jpg", caption: "Fixing a leak under the sink", tag: "Plumbing" },
+    { src: "kitchen-tap.jpg", caption: "New kitchen tap", tag: "Plumbing" },
+    { src: "leak-finding.jpg", caption: "Finding a hidden leak with an inspection camera", tag: "Plumbing", wide: true },
+    { src: "door-handle-repair.jpg", caption: "Door handle repaired", tag: "Odd jobs" },
+    { src: "floorboards-repair.jpg", caption: "Floorboards repaired", tag: "Carpentry" }
+  ],
+
   // The acrostic review, kept separate so each design can feature it.
   acrostic: [["G", "reat at his job."], ["E", "xcellent and efficient at his work."], ["O", "rganised."], ["R", "eliable."], ["G", "ood at attention to detail."], ["E", "xperienced."]]
 };

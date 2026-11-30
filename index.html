@@ -98,6 +98,36 @@
   .svc li{padding:5px 0;border-top:1px dashed var(--line)}
   .svc-foot{margin-top:28px;text-align:center;color:var(--muted)}
 
+  /* gallery */
+  #work{padding-bottom:40px}
+  .gallery{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:280px;grid-auto-flow:dense;gap:14px}
+  .shot{position:relative;margin:0;border-radius:16px;overflow:hidden;background:var(--line);cursor:zoom-in;border:0;padding:0;font:inherit;text-align:left}
+  .shot.wide{grid-column:span 2}
+  .shot img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+  .shot:hover img{transform:scale(1.04)}
+  .shot .cap{position:absolute;left:10px;right:10px;bottom:10px;background:rgba(255,253,249,.94);color:var(--ink);border-radius:12px;padding:9px 12px;font-size:14px;font-weight:600;line-height:1.3;box-shadow:0 6px 18px -8px rgba(0,0,0,.35)}
+  .shot .cap small{display:block;font-size:11.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--orange-deep);margin-bottom:2px}
+  .shot:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+  dialog.lb{border:0;padding:0;background:transparent;max-width:min(92vw,900px);width:100%;overflow:visible}
+  dialog.lb::backdrop{background:rgba(25,18,10,.86)}
+  .lb figure{margin:0;background:var(--paper);border-radius:20px;overflow:hidden}
+  .lb img{width:100%;max-height:72vh;object-fit:contain;background:#1e1a15}
+  .lb figcaption{padding:16px 20px;font-weight:600;display:flex;justify-content:space-between;gap:16px;align-items:center}
+  .lb figcaption small{color:var(--muted);font-weight:500}
+  .lb .nav{position:absolute;top:50%;transform:translateY(-50%);width:48px;height:48px;border-radius:50%;border:0;background:var(--paper);font-size:22px;cursor:pointer;box-shadow:0 6px 20px -6px rgba(0,0,0,.5)}
+  .lb .prev{left:-24px}.lb .next{right:-24px}
+  .lb .x{position:absolute;top:-16px;right:-16px;width:40px;height:40px;border-radius:50%;border:0;background:var(--orange);font-size:20px;font-weight:700;cursor:pointer}
+  @media (max-width:900px){
+    .gallery{grid-template-columns:1fr 1fr;grid-auto-rows:200px;gap:10px}
+    .shot .cap{font-size:12.5px;padding:6px 9px;left:6px;right:6px;bottom:6px}
+    .shot .cap small{display:none}
+    .lb .prev{left:6px}.lb .next{right:6px}.lb .x{right:6px}
+  }
+  @media (max-width:480px){
+    .top .btn .js-phone{display:none}
+    .top .btn{padding:11px;gap:0}
+  }
+
   /* how */
   .how{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;counter-reset:s}
   .step{padding:28px;border-radius:var(--r);background:var(--dark);color:var(--cream);position:relative}
@@ -174,8 +204,8 @@
 <header class="top">
   <div class="wrap">
     <a class="brand" href="#"><img src="https://handymangeorge.uk/images/HandymanGeorgelogo.png" alt="">Handyman George</a>
-    <nav class="links"><a href="#reviews">Reviews</a><a href="#services">Services</a><a href="#prices">Prices</a><a href="#about">About</a><a href="#areas">Areas</a></nav>
-    <a class="btn btn-primary" href="tel:+447526856614"><svg><use href="#i-phone"/></svg><span class="js-phone">07526 856614</span></a>
+    <nav class="links"><a href="#reviews">Reviews</a><a href="#work">My work</a><a href="#services">Services</a><a href="#prices">Prices</a><a href="#about">About</a><a href="#areas">Areas</a></nav>
+    <a class="btn btn-primary" href="tel:+447526856614" aria-label="Call 07526 856614"><svg><use href="#i-phone"/></svg><span class="js-phone">07526 856614</span></a>
   </div>
 </header>
 
@@ -214,6 +244,23 @@
   </div>
 </section>
 
+<section id="work">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><div class="eyebrow">My work</div><h2>A few jobs I've done around here.</h2></div>
+      <div class="g-note">Tap a photo to see it bigger</div>
+    </div>
+    <div class="gallery" id="gal"></div>
+  </div>
+</section>
+
+<dialog class="lb" id="lb" aria-label="Photo viewer">
+  <button class="x" aria-label="Close">×</button>
+  <button class="nav prev" aria-label="Previous photo">←</button>
+  <figure><img alt=""><figcaption><span></span><small></small></figcaption></figure>
+  <button class="nav next" aria-label="Next photo">→</button>
+</dialog>
+
 <section id="services">
   <div class="wrap">
     <div class="sec-head">
@@ -246,7 +293,7 @@
     <div class="card about" id="about">
       <div class="eyebrow">About me</div>
       <h2>I learned it all the hard way.</h2>
-      <div class="about-img"><img src="https://handymangeorge.uk/images/wooden-fireplace.jpg" alt="A fireplace surround George built from scratch" style="object-position:50% 25%"></div>
+      <div class="about-img"><img src="https://handymangeorge.uk/images/plumber.jpg" alt="George at work on a bathroom basin" style="object-position:50% 22%"></div>
       <p>I grew up in Slovakia, where you fixed your own house because nobody else would. I studied electrics, electronics and mechanics, and came to the UK in 2005.</p>
       <p>I taught myself carpentry and plumbing, qualified as an electrician (City &amp; Guilds 2382), and spent years working alongside an architect before starting out on my own.</p>
       <p>Now I live in Burnham with my family, and I focus on the short jobs — an hour or two, up to a day — and doing them right.</p>
@@ -299,6 +346,27 @@
     `<div class="price-row"><span>${p.what}</span><span class="p">${p.price}${p.per?`<small>${p.per}</small>`:''}</span></div>`).join('');
   document.getElementById('ar').innerHTML = G.areas.map(a =>
     `<span class="chip${G.areasMain.includes(a)?' main':''}">${a}</span>`).join('');
+
+  // gallery + lightbox
+  const photo = s => s.includes('/') ? s : G.img + s;
+  const gal = document.getElementById('gal'), lb = document.getElementById('lb');
+  gal.innerHTML = G.gallery.map((p, i) =>
+    `<button class="shot${p.wide?' wide':''}" data-i="${i}"><img src="${photo(p.src)}" alt="${esc(p.caption)}" loading="lazy"><span class="cap"><small>${esc(p.tag)}</small>${esc(p.caption)}</span></button>`).join('');
+  let cur = 0;
+  const show = i => {
+    cur = (i + G.gallery.length) % G.gallery.length;
+    const p = G.gallery[cur];
+    lb.querySelector('img').src = photo(p.src);
+    lb.querySelector('img').alt = p.caption;
+    lb.querySelector('figcaption span').textContent = p.caption;
+    lb.querySelector('figcaption small').textContent = `${cur + 1} / ${G.gallery.length}`;
+  };
+  gal.addEventListener('click', e => { const b = e.target.closest('.shot'); if (b) { show(+b.dataset.i); lb.showModal(); } });
+  lb.querySelector('.prev').onclick = () => show(cur - 1);
+  lb.querySelector('.next').onclick = () => show(cur + 1);
+  lb.querySelector('.x').onclick = () => lb.close();
+  lb.addEventListener('click', e => { if (e.target === lb) lb.close(); });
+  lb.addEventListener('keydown', e => { if (e.key === 'ArrowLeft') show(cur - 1); if (e.key === 'ArrowRight') show(cur + 1); });
 </script>
 </body>
 </html>

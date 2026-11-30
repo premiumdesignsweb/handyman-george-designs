@@ -9,3 +9,13 @@ Three design concepts for Handyman George (Slough, Windsor & Maidenhead), sharin
 `index.html` is the live home page (design A). `designs/` is the picker page comparing all three; `warm/` redirects home. Shared content (reviews, services, prices, areas) lives in `assets/content.js`.
 
 Photos are currently loaded from handymangeorge.uk.
+
+## Adding photos
+
+The home page has a "My work" gallery. To add a photo, put the file in `assets/photos/` and add a line to the `gallery` list in `assets/content.js`:
+
+```js
+{ src: "assets/photos/new-kitchen.jpg", caption: "Kitchen cupboards rehung", tag: "Carpentry" },
+```
+
+Add `wide: true` for landscape photos. Photos at least 1200px wide look best.
