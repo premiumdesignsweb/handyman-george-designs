@@ -8,7 +8,7 @@ window.GEORGE = {
   img: "https://handymangeorge.uk/images/",
 
   areasMain: ["Slough", "Windsor", "Maidenhead", "Burnham"],
-  areas: ["Burnham", "Slough", "Windsor", "Maidenhead", "Eton", "Eton Wick", "Datchet", "Langley", "Cippenham", "Taplow", "Dorney", "Farnham Royal", "Farnham Common", "Stoke Poges", "Wexham", "George Green", "Iver", "Iver Heath", "Colnbrook", "Horton", "Old Windsor", "Egham", "Staines", "Cookham", "Cookham Dean", "Bray", "Holyport", "White Waltham", "Knowl Hill", "Wooburn Green", "Bourne End", "Beaconsfield", "Hedgerley", "Marlow"],
+  areas: ["Burnham", "Slough", "Windsor", "Maidenhead", "Eton", "Eton Wick", "Datchet", "Langley", "Cippenham", "Chalvey", "Taplow", "Dorney", "Bray", "Holyport", "Oakley Green", "Moneyrow Green", "Farnham Royal", "Farnham Common", "Stoke Poges", "Wexham", "George Green", "Hedgerley", "Iver", "Iver Heath", "Colnbrook", "Horton", "Old Windsor", "Egham", "Staines-upon-Thames", "Ascot", "Bracknell", "Cookham", "Cookham Dean", "Hedsor", "Bourne End", "Wooburn Green", "Beaconsfield", "Marlow", "High Wycombe", "White Waltham", "Littlewick Green", "Knowl Hill", "Henley-on-Thames", "Wokingham", "Reading"],
 
   services: [
     { key: "electrics", name: "Electrical", note: "City & Guilds 2382 qualified", items: ["Sockets & switches", "Lights & fittings", "Dimmers", "Tripping fuses", "Fault finding", "Pull-cord switches"] },
@@ -23,7 +23,7 @@ window.GEORGE = {
     { what: "Electrical or plumbing fault finding", price: "from £30", per: "per half hour" },
     { what: "Minimum call-out within 5 miles of Burnham", price: "1 hour", per: "" },
     { what: "Minimum call-out further afield", price: "2 hours", per: "" },
-    { what: "Night emergency (10pm – 8am)", price: "£99", per: "first hour, then £40 per half hour" },
+    { what: "Night emergency (10pm to 8am)", price: "£99", per: "first hour, then £40 per half hour" },
     { what: "Cooker hood swap: visor / integrated / chimney", price: "£150 / £200 / £250", per: "from, like-for-like" }
   ],
 
@@ -48,7 +48,10 @@ window.GEORGE = {
     { short: "Willing to take time", tag: "Repairs", text: "George was very professional, punctual and very helpful. even when i asked a question regarding something else he was willing to take time to answer and provide help. Thanks George." },
     { short: "Economic service", tag: "Shed fascia", text: "Fixed back a wooden fascia on shed. Very professional, knowledgeable and polite. Economic service, recommended and will use again." },
     { short: "Impeccable", tag: "Repeat jobs", text: "Worked with George a few times now and his work is impeccable. His services are highly recommended." },
-    { short: "Excellent workmanship", tag: "General jobs", text: "Excellent workmanship, on time and friendly." }
+    { short: "Excellent workmanship", tag: "General jobs", text: "Excellent workmanship, on time and friendly." },
+    { short: "Saved me a few pounds", tag: "Urgent door repair", text: "I am extremely happy with the service provided by George. He was very efficient and was completed an urgent job for a reasonable price . To be honest he saved me a few pounds by saving an old door by repairing it instead of going through a long hassle getting a new one fitted . I would say he is a person who would go the extra mile to help people. I will have no problem hiring George again when needed . God bless him !" },
+    { short: "Flexible and punctual", tag: "Cabinets & coffee table", text: "Handyman George did a couple of jobs putting up cabinets and coffee table in my house. He was flexible on time, was punctual and did the jobs well." },
+    { short: "So precise", tag: "Picture hanging", text: "George was really friendly and very good at his job. He helped me to put 5 pictures up on the wall, and was so precise with the measurement. He also helped me to adjust a house plant out of goodwill. Will definitely recommend him." }
   ],
 
   // Photo gallery ("My work"). To add a photo: put the file in assets/photos/
