@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Handyman George — “I can't praise George highly enough.”</title>
+<meta name="description" content="Handyman in Slough, Windsor and Maidenhead. Electrics, plumbing, carpentry and odd jobs. Qualified electrician, fully insured. Call 07526 856614.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,600;1,9..144,300;1,9..144,400&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{--paper:#F3EFE7;--paper-2:#EAE4D8;--ink:#1D2320;--muted:#6A6A62;--line:#D5CEBF;--accent:#D86A00;--forest:#24332C}
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.65 "Instrument Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+  a{color:inherit}
+  img{display:block;max-width:100%}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 32px}
+  .serif{font-family:Fraunces,Georgia,serif;font-optical-sizing:auto}
+  .label{font-size:12.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+  .acc{color:var(--accent)}
+
+  /* masthead */
+  .mast{border-bottom:1px solid var(--ink);padding:18px 0}
+  .mast .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px}
+  .mast .name{font-family:Fraunces;font-size:24px;font-weight:600;text-decoration:none;letter-spacing:-.01em}
+  .mast .name i{font-weight:300;color:var(--accent)}
+  .mast nav{display:flex;gap:26px;font-size:14.5px;font-weight:500}
+  .mast nav a{text-decoration:none;color:var(--muted)}
+  .mast nav a:hover{color:var(--ink)}
+  .call{display:inline-flex;align-items:center;gap:9px;background:var(--ink);color:var(--paper);text-decoration:none;font-weight:600;padding:11px 18px;border-radius:999px;font-size:15px;transition:background .15s}
+  .call:hover{background:var(--accent)}
+  .call svg{width:16px;height:16px}
+  .strip{border-bottom:1px solid var(--line);padding:9px 0;font-size:13px;color:var(--muted)}
+  .strip .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+
+  /* hero quote */
+  .hero{padding:64px 0 64px;border-bottom:1px solid var(--line)}
+  .hero .stars{color:var(--accent);font-size:20px;letter-spacing:4px}
+  .hero blockquote{margin:20px 0 0;font-family:Fraunces;font-weight:300;font-size:clamp(46px,7.4vw,112px);line-height:.98;letter-spacing:-.035em}
+  .hero blockquote em{font-style:italic;color:var(--accent)}
+  .hero .by{margin-top:28px;display:flex;align-items:center;gap:14px;color:var(--muted);font-size:15px}
+  .hero .by::before{content:"";width:48px;height:1px;background:var(--ink)}
+  .intro{display:grid;grid-template-columns:1fr 1fr 1fr;gap:40px;margin-top:72px;padding-top:30px;border-top:1px solid var(--ink)}
+  .intro h1{font-family:Fraunces;font-weight:400;font-size:28px;line-height:1.2;margin:0;letter-spacing:-.01em}
+  .intro p{margin:0;color:#3D433F}
+  .intro .act{display:flex;flex-direction:column;gap:12px;align-items:flex-start}
+  .bignum{font-family:Fraunces;font-size:40px;font-weight:400;text-decoration:none;line-height:1;border-bottom:2px solid var(--accent);padding-bottom:4px}
+  .bignum:hover{color:var(--accent)}
+  .small-link{font-size:15px;font-weight:600;text-decoration:none;border-bottom:1px solid var(--line)}
+  .small-link:hover{border-color:var(--ink)}
+
+  section{padding:100px 0;border-bottom:1px solid var(--line)}
+  .sec{display:grid;grid-template-columns:220px 1fr;gap:48px}
+  .sec .side{position:sticky;top:28px;align-self:start}
+  .sec .side .n{font-family:Fraunces;font-size:72px;font-weight:300;line-height:1;color:var(--accent)}
+  .sec .side .label{margin-top:10px;display:block}
+  h2{font-family:Fraunces;font-weight:400;font-size:clamp(38px,4.6vw,64px);line-height:1.02;letter-spacing:-.03em;margin:0 0 40px}
+  h2 i{font-weight:300;color:var(--accent)}
+
+  /* reviews list */
+  .quotes{columns:2 360px;column-gap:48px}
+  .qt{break-inside:avoid;margin:0 0 40px;padding-top:20px;border-top:1px solid var(--line)}
+  .qt .lead{font-family:Fraunces;font-size:28px;line-height:1.15;letter-spacing:-.015em;margin:0 0 12px}
+  .qt .lead::before{content:"“";color:var(--accent)}
+  .qt .lead::after{content:"”";color:var(--accent)}
+  .qt p{margin:0;color:#3D433F;font-size:16px}
+  .qt .who{margin-top:12px;font-size:13px;color:var(--muted);display:flex;gap:10px}
+  .qt .who b{color:var(--accent);letter-spacing:2px;font-weight:400}
+  .qt.hide{display:none}
+  .expand{background:none;border:1px solid var(--ink);border-radius:999px;padding:13px 22px;font:600 15px "Instrument Sans";cursor:pointer;color:var(--ink)}
+  .expand:hover{background:var(--ink);color:var(--paper)}
+
+  /* acrostic feature */
+  .acro{background:var(--forest);color:var(--paper);padding:100px 0;border:0}
+  .acro .grid{display:grid;grid-template-columns:1fr 1.3fr;gap:60px;align-items:center}
+  .acro .intro-t{font-family:Fraunces;font-size:clamp(30px,3.4vw,44px);font-weight:300;line-height:1.15;letter-spacing:-.02em;margin:0}
+  .acro .intro-t i{color:#F2A65A}
+  .acro ol{list-style:none;margin:0;padding:0}
+  .acro li{display:flex;align-items:baseline;gap:3px;padding:8px 0;border-bottom:1px solid #ffffff22;font-family:Fraunces;font-weight:300;font-size:30px;letter-spacing:-.01em}
+  .acro li b{font-family:Fraunces;font-weight:400;font-size:64px;line-height:.9;color:#F2A65A;width:52px;text-align:right}
+  .acro .label{color:#ffffff99}
+
+  /* services */
+  .svc{display:grid;grid-template-columns:1fr 1fr;gap:0 48px}
+  .svc .s{padding:24px 0;border-top:1px solid var(--line)}
+  .svc h3{font-family:Fraunces;font-weight:600;font-size:26px;margin:0;letter-spacing:-.01em;display:flex;justify-content:space-between;gap:12px;align-items:baseline}
+  .svc h3 span{font-family:"Instrument Sans";font-size:13px;font-weight:600;color:var(--accent);letter-spacing:.04em}
+  .svc p{margin:6px 0 0;color:#3D433F}
+
+  /* prices */
+  .ptable{width:100%;border-collapse:collapse;font-size:17px}
+  .ptable td{padding:18px 0;border-top:1px solid var(--line);vertical-align:top}
+  .ptable td:last-child{text-align:right;font-family:Fraunces;font-size:24px;white-space:nowrap;padding-left:20px}
+  .ptable td:last-child small{display:block;font-family:"Instrument Sans";font-size:13px;color:var(--muted)}
+  .terms{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:36px}
+  .terms div{background:var(--paper-2);padding:20px;border-radius:4px;font-size:15px;color:#3D433F}
+  .terms b{display:block;font-family:Fraunces;font-weight:600;font-size:18px;color:var(--ink);margin-bottom:4px}
+
+  /* about */
+  .about{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+  .about figure{margin:0}
+  .about img{width:100%;aspect-ratio:4/5;object-fit:cover;filter:sepia(.15) saturate(.9)}
+  .about figcaption{font-size:13px;color:var(--muted);margin-top:10px}
+  .about .drop::first-letter{font-family:Fraunces;float:left;font-size:84px;line-height:.8;padding:8px 10px 0 0;color:var(--accent)}
+  .about p{margin:0 0 18px;font-size:18px;color:#2E3430}
+
+  .areas{font-family:Fraunces;font-size:clamp(22px,2.4vw,30px);line-height:1.5;font-weight:300;color:#7E7C72;margin:0}
+  .areas b{font-weight:600;color:var(--ink)}
+
+  /* closing */
+  .close{text-align:center;padding:120px 0;border:0}
+  .close .q{font-family:Fraunces;font-style:italic;font-weight:300;font-size:clamp(26px,3vw,36px);color:var(--muted);margin:0 0 20px}
+  .close h2{font-size:clamp(50px,8vw,120px);margin:0}
+  .close .bignum{font-size:clamp(36px,5vw,64px);display:inline-block;margin:26px 0 30px}
+  .close .row{display:flex;justify-content:center;gap:22px;flex-wrap:wrap}
+  footer{border-top:1px solid var(--ink);padding:22px 0 100px;font-size:13.5px;color:var(--muted)}
+  footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+
+  .callbar{display:none}
+  @media (max-width:900px){
+    .mast nav,.strip .hide-m{display:none}
+    .intro,.sec,.acro .grid,.about,.svc,.terms{grid-template-columns:1fr}
+    .sec{gap:16px}
+    .sec .side{position:static;display:flex;align-items:baseline;gap:14px}
+    .sec .side .n{font-size:44px}
+    section{padding:70px 0}
+    .hero{padding:56px 0 50px}
+    .wrap{padding:0 22px}
+    .callbar{display:flex;position:fixed;left:14px;right:14px;bottom:14px;z-index:30;justify-content:center;align-items:center;gap:10px;padding:16px;border-radius:999px;background:var(--ink);color:var(--paper);text-decoration:none;font-weight:600;box-shadow:0 12px 30px -10px rgba(0,0,0,.45)}
+    .callbar svg{width:18px;height:18px}
+  }
+  .back{position:fixed;left:16px;bottom:16px;z-index:40;background:var(--paper);border:1px solid var(--ink);border-radius:999px;padding:7px 14px;font-size:13px;font-weight:600;text-decoration:none}
+  @media (max-width:900px){.back{bottom:86px;left:14px}.mast .name{font-size:21px;white-space:nowrap}.call{white-space:nowrap;padding:10px 14px;font-size:14px}}
+</style>
+</head>
+<body>
+<a class="back" href="../">← All designs</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></symbol>
+</svg>
+
+<div class="strip"><div class="wrap"><span>Slough · Windsor · Maidenhead · Burnham</span><span class="hide-m">Qualified electrician (City &amp; Guilds 2382) · Fully insured</span></div></div>
+<header class="mast">
+  <div class="wrap">
+    <a class="name" href="#">Handyman <i>George</i></a>
+    <nav><a href="#reviews">Reviews</a><a href="#services">Services</a><a href="#prices">Prices</a><a href="#about">About</a></nav>
+    <a class="call" href="tel:+447526856614"><svg><use href="#i-phone"/></svg>07526 856614</a>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <div class="stars">★★★★★</div>
+    <blockquote>“I can't praise George highly enough. <em>I'd give him more stars if I could!</em>”</blockquote>
+    <div class="by">A customer, on Google</div>
+    <div class="intro">
+      <h1>Handyman George fits, fixes and repairs almost anything around the house.</h1>
+      <p>Electrics, plumbing, carpentry, TV mounting and the odd jobs that never get done. Short jobs — an hour to a day — across Slough, Windsor, Maidenhead and about ten miles around.</p>
+      <div class="act">
+        <a class="bignum" href="tel:+447526856614">07526 856614</a>
+        <a class="small-link" href="https://wa.me/447526856614">Or WhatsApp a photo of the job →</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<section id="reviews">
+  <div class="wrap sec">
+    <div class="side"><div class="n">01</div><span class="label">Reviews</span></div>
+    <div>
+      <h2>Every single review:<br><i>five stars.</i></h2>
+      <div class="quotes" id="qs"></div>
+      <button class="expand" id="ex">Read every review</button>
+    </div>
+  </div>
+</section>
+
+<section class="acro">
+  <div class="wrap grid">
+    <div>
+      <span class="label">One review, in full</span>
+      <p class="intro-t" style="margin-top:16px">One customer didn't write a paragraph. <i>They wrote his name.</i></p>
+    </div>
+    <ol id="ac"></ol>
+  </div>
+</section>
+
+<section id="services">
+  <div class="wrap sec">
+    <div class="side"><div class="n">02</div><span class="label">Services</span></div>
+    <div>
+      <h2>Small jobs, <i>done properly.</i></h2>
+      <div class="svc" id="sv"></div>
+    </div>
+  </div>
+</section>
+
+<section id="prices">
+  <div class="wrap sec">
+    <div class="side"><div class="n">03</div><span class="label">Prices</span></div>
+    <div>
+      <h2>No surprises <i>on the bill.</i></h2>
+      <table class="ptable" id="pt"></table>
+      <div class="terms">
+        <div><b>Send a photo first</b>Most jobs are priced individually. A WhatsApp photo gets you a guide price.</div>
+        <div><b>Pay when it's done</b>Cash for your first job; bank transfer on site after that.</div>
+        <div><b>Fully insured</b>For work in homes and on commercial premises.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap sec">
+    <div class="side"><div class="n">04</div><span class="label">About</span></div>
+    <div class="about">
+      <div>
+        <h2 style="margin-bottom:28px">Learned from necessity. <i>Qualified by choice.</i></h2>
+        <p class="drop">George grew up in Slovakia, where people maintained their own homes because there was nobody else to call. He studied electrics, electronics and mechanics before moving to the UK in 2005.</p>
+        <p>He taught himself carpentry and plumbing, then qualified as an electrician (City &amp; Guilds 2382) and spent several years working with an architect.</p>
+        <p>Today he lives in Burnham with his family and runs his own business — focused on the short jobs, done well.</p>
+      </div>
+      <figure><img src="https://handymangeorge.uk/images/handyman-george.jpg" alt="George at work fitting a chandelier" style="object-position:40% 30%"><figcaption>George, fitting a chandelier.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap sec">
+    <div class="side"><div class="n">05</div><span class="label">Areas</span></div>
+    <div><h2>Ten miles around <i>Burnham.</i></h2><p class="areas" id="ar"></p></div>
+  </div>
+</section>
+
+<section class="close">
+  <div class="wrap">
+    <p class="q">Paint your hall, build a wall —</p>
+    <h2>George is the <i>one to call.</i></h2>
+    <a class="bignum" href="tel:+447526856614">07526 856614</a>
+    <div class="row">
+      <a class="small-link" href="https://wa.me/447526856614">WhatsApp a photo</a>
+      <a class="small-link" href="sms:+447526856614">Send a text</a>
+      <a class="small-link" href="mailto:g_palko@yahoo.co.uk">Email George</a>
+    </div>
+  </div>
+</section>
+<footer><div class="wrap"><span>© Handyman George, Burnham</span><span>Reviews reproduced from Google</span></div></footer>
+<a class="callbar" href="tel:+447526856614"><svg><use href="#i-phone"/></svg>Call George · 07526 856614</a>
+
+<script src="../assets/content.js"></script>
+<script>
+  const G = window.GEORGE, esc = s => s.replace(/[&<>]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+  const SHOW = 8;
+  document.getElementById('qs').innerHTML = G.reviews.map((r, i) =>
+    `<div class="qt${i>=SHOW?' hide':''}"><div class="lead">${esc(r.short)}</div><p>${esc(r.text)}</p><div class="who"><b>★★★★★</b><span>${esc(r.tag)}</span></div></div>`).join('');
+  const ex = document.getElementById('ex');
+  ex.textContent = `Read all ${G.reviews.length} reviews`;
+  ex.onclick = () => { document.querySelectorAll('.qt.hide').forEach(e => e.classList.remove('hide')); ex.remove(); };
+  document.getElementById('ac').innerHTML = G.acrostic.map(([l, t]) => `<li><b>${l}</b><span>${t}</span></li>`).join('');
+
+  const blurb = s => s.items.slice(0, 5).join(', ') + ' and more.';
+  document.getElementById('sv').innerHTML = G.services.map(s =>
+    `<div class="s"><h3>${s.name}<span>${s.note}</span></h3><p>${blurb(s)}</p></div>`).join('');
+  document.getElementById('pt').innerHTML = G.prices.map(p =>
+    `<tr><td>${p.what}</td><td>${p.price}${p.per?`<small>${p.per}</small>`:''}</td></tr>`).join('');
+  document.getElementById('ar').innerHTML = G.areas.map(a => G.areasMain.includes(a) ? `<b>${a}</b>` : a).join(', ') + '.';
+</script>
+</body>
+</html>

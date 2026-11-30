@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Handyman George · Slough, Windsor &amp; Maidenhead</title>
+<meta name="description" content="Handyman in Slough, Windsor and Maidenhead. Electrics, plumbing, carpentry, TV mounting and odd jobs. Qualified electrician, fully insured. Call 07526 856614.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --cream:#FBF6EE; --paper:#FFFDF9; --ink:#1E1A15; --muted:#6B6158; --line:#EADFCF;
+    --orange:#F27A00; --orange-deep:#C65F00; --orange-soft:#FFE6CC; --dark:#211C17;
+    --r:20px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--cream);color:var(--ink);font:17px/1.6 Figtree,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+  a{color:inherit}
+  img{max-width:100%;display:block}
+  .wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+  h1,h2,h3{font-family:"Bricolage Grotesque",sans-serif;line-height:1.05;letter-spacing:-.02em;margin:0}
+  .eyebrow{font-weight:700;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--orange-deep)}
+  .stars{color:var(--orange);letter-spacing:2px}
+
+  /* buttons */
+  .btn{display:inline-flex;align-items:center;gap:10px;padding:16px 24px;border-radius:999px;font-weight:700;text-decoration:none;font-size:17px;transition:transform .15s,box-shadow .15s,background .15s}
+  .btn svg{width:20px;height:20px}
+  .btn-primary{background:var(--orange);color:#1a0e00;box-shadow:0 6px 0 var(--orange-deep)}
+  .btn-primary:hover{transform:translateY(-2px);box-shadow:0 8px 0 var(--orange-deep)}
+  .btn-primary:active{transform:translateY(4px);box-shadow:0 2px 0 var(--orange-deep)}
+  .btn-ghost{border:2px solid var(--ink);color:var(--ink)}
+  .btn-ghost:hover{background:var(--ink);color:var(--cream)}
+
+  /* header */
+  header.top{position:sticky;top:0;z-index:20;background:rgba(251,246,238,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:72px}
+  .brand{display:flex;align-items:center;gap:12px;text-decoration:none;font-family:"Bricolage Grotesque";font-weight:800;font-size:21px}
+  .brand img{height:44px;width:auto}
+  nav.links{display:flex;gap:28px;font-weight:600;font-size:15px}
+  nav.links a{text-decoration:none;color:var(--muted)}
+  nav.links a:hover{color:var(--ink)}
+  .top .btn{padding:11px 18px;font-size:15px;box-shadow:0 4px 0 var(--orange-deep)}
+
+  /* hero */
+  .hero{padding:72px 0 56px}
+  .hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
+  .hero h1{font-size:clamp(44px,6vw,78px);font-weight:800;margin:18px 0 22px}
+  .hero h1 em{font-style:normal;color:var(--orange-deep);position:relative;white-space:nowrap}
+  .hero h1 em::after{content:"";position:absolute;left:0;right:0;bottom:.04em;height:.18em;background:var(--orange-soft);z-index:-1;border-radius:4px}
+  .hero p.lead{font-size:20px;color:var(--muted);max-width:30em;margin:0 0 32px}
+  .cta-row{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+  .trust{display:flex;flex-wrap:wrap;gap:10px 26px;margin-top:36px;font-size:15px;font-weight:600}
+  .trust span{display:flex;align-items:center;gap:8px}
+  .trust svg{width:18px;height:18px;color:var(--orange-deep)}
+  .hero-photo{position:relative}
+  .hero-photo .frame{border-radius:32px;overflow:hidden;aspect-ratio:4/4.4;background:#ddd;transform:rotate(1.5deg);box-shadow:0 30px 60px -30px rgba(60,30,0,.45)}
+  .hero-photo .frame img{width:100%;height:100%;object-fit:cover;object-position:40% 30%}
+  .float-quote{position:absolute;left:-36px;bottom:-28px;max-width:300px;background:var(--paper);border-radius:18px;padding:18px 20px;box-shadow:0 20px 40px -18px rgba(60,30,0,.35);transform:rotate(-2deg);font-weight:600;line-height:1.4}
+  .float-quote small{display:block;margin-top:6px;color:var(--muted);font-weight:500;font-size:13px}
+  .float-badge{position:absolute;top:22px;right:-18px;background:var(--dark);color:var(--cream);border-radius:16px;padding:12px 16px;font-size:14px;font-weight:600;transform:rotate(3deg)}
+  .float-badge b{display:block;font-family:"Bricolage Grotesque";font-size:28px;color:var(--orange)}
+
+  section{padding:88px 0}
+  .sec-head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:40px;flex-wrap:wrap}
+  .sec-head h2{font-size:clamp(34px,4.2vw,54px);font-weight:800;max-width:16em;margin-top:10px}
+
+  /* reviews */
+  #reviews{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .masonry{columns:3 320px;column-gap:20px}
+  .review{break-inside:avoid;margin:0 0 20px;background:var(--cream);border:1px solid var(--line);border-radius:var(--r);padding:24px}
+  .review .stars{font-size:15px}
+  .review h3{font-size:22px;margin:10px 0 10px}
+  .review p{margin:0;color:#3d352d;font-size:16px}
+  .review .tag{display:inline-block;margin-top:14px;font-size:12.5px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.08em}
+  .review.hl{background:var(--orange);border-color:var(--orange)}
+  .review.hl p,.review.hl .tag{color:#2b1600}
+  .review.hl .stars{color:#2b1600}
+  .review.acro{background:var(--dark);color:var(--cream);border-color:var(--dark)}
+  .review.acro ul{list-style:none;padding:0;margin:8px 0 0;font-size:18px}
+  .review.acro li b{font-family:"Bricolage Grotesque";color:var(--orange);font-size:30px;display:inline-block;width:28px}
+  .review.acro .tag{color:#b9ad9f}
+  .review.hidden{display:none}
+  .more{text-align:center;margin-top:20px}
+  .g-note{font-size:14px;color:var(--muted);display:flex;align-items:center;gap:8px}
+
+  /* services */
+  .svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .svc{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:28px;transition:transform .2s,box-shadow .2s}
+  .svc:hover{transform:translateY(-4px);box-shadow:0 20px 40px -24px rgba(60,30,0,.3)}
+  .svc .ic{width:52px;height:52px;border-radius:14px;background:var(--orange-soft);display:grid;place-items:center;margin-bottom:18px}
+  .svc .ic svg{width:26px;height:26px;color:var(--orange-deep)}
+  .svc h3{font-size:24px}
+  .svc .note{font-size:14px;font-weight:600;color:var(--orange-deep);margin:4px 0 14px}
+  .svc ul{margin:0;padding:0;list-style:none;font-size:15.5px;color:#4a4037}
+  .svc li{padding:5px 0;border-top:1px dashed var(--line)}
+  .svc-foot{margin-top:28px;text-align:center;color:var(--muted)}
+
+  /* how */
+  .how{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;counter-reset:s}
+  .step{padding:28px;border-radius:var(--r);background:var(--dark);color:var(--cream);position:relative}
+  .step::before{counter-increment:s;content:counter(s);font-family:"Bricolage Grotesque";font-weight:800;font-size:64px;line-height:1;color:var(--orange);display:block;margin-bottom:12px}
+  .step h3{font-size:24px;margin-bottom:6px}
+  .step p{margin:0;color:#cfc4b6;font-size:16px}
+
+  /* prices + about */
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:start}
+  .two>*{min-width:0}
+  @media (max-width:600px){.card{padding:24px 20px}.price-row{flex-direction:column;gap:2px}.price-row .p{text-align:left;white-space:normal}}
+  .card{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:32px}
+  .card h2{font-size:36px;margin:8px 0 18px}
+  .price-row{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-top:1px solid var(--line)}
+  .price-row .p{font-family:"Bricolage Grotesque";font-weight:700;font-size:20px;white-space:nowrap;text-align:right}
+  .price-row .p small{display:block;font-family:Figtree;font-weight:500;font-size:13px;color:var(--muted)}
+  .fine{font-size:14.5px;color:var(--muted);margin:16px 0 0}
+  .about-img{border-radius:16px;overflow:hidden;margin-bottom:20px;aspect-ratio:16/9}
+  .about-img img{width:100%;height:100%;object-fit:cover}
+  .about p{margin:0 0 14px;color:#4a4037}
+
+  /* areas */
+  .chips{display:flex;flex-wrap:wrap;gap:10px}
+  .chip{padding:9px 16px;border-radius:999px;background:var(--paper);border:1px solid var(--line);font-weight:600;font-size:15px}
+  .chip.main{background:var(--ink);color:var(--cream);border-color:var(--ink)}
+
+  /* final cta */
+  .final{background:var(--orange);padding:96px 0;text-align:center}
+  .final h2{font-size:clamp(40px,6vw,80px);font-weight:800;color:#1a0e00}
+  .final .num{display:inline-block;margin:22px 0 28px;font-family:"Bricolage Grotesque";font-weight:800;font-size:clamp(36px,5.5vw,68px);color:#1a0e00;text-decoration:none;border-bottom:5px solid #1a0e00;line-height:1.1}
+  .final p{margin:0 auto;max-width:34em;color:#3a1f00;font-weight:500}
+  .final .cta-row{justify-content:center;margin-top:28px}
+  .final .btn-dark{background:#1a0e00;color:#fff}
+  .final .btn-ghost{border-color:#1a0e00;color:#1a0e00}
+  footer{padding:32px 0 100px;font-size:14px;color:var(--muted)}
+  footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+
+  /* mobile call bar */
+  .callbar{display:none}
+  @media (max-width:900px){
+    nav.links{display:none}
+    .hero{padding-top:40px}
+    .hero .wrap,.two{grid-template-columns:1fr}
+    .hero-photo{max-width:440px;margin:0 auto 20px;width:88%}
+    .float-quote{left:-16px}
+    .float-badge{right:-10px}
+    .svc-grid,.how{grid-template-columns:1fr}
+    section{padding:64px 0}
+    .callbar{display:grid;grid-template-columns:1fr 1fr;gap:10px;position:fixed;left:12px;right:12px;bottom:12px;z-index:30}
+    .callbar a{display:flex;justify-content:center;align-items:center;gap:8px;padding:15px;border-radius:16px;font-weight:700;text-decoration:none;box-shadow:0 10px 30px -10px rgba(0,0,0,.4)}
+    .callbar .c{background:var(--orange);color:#1a0e00}
+    .callbar .w{background:var(--dark);color:#fff}
+    .callbar svg{width:18px;height:18px}
+  }
+  @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+  .back{position:fixed;left:16px;bottom:16px;z-index:40;background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:13px;font-weight:600;text-decoration:none;box-shadow:0 6px 20px -8px rgba(0,0,0,.25)}
+  @media (max-width:900px){.back{bottom:86px;left:12px}.brand{font-size:18px;white-space:nowrap}.brand img{height:36px}.top .btn{white-space:nowrap;padding:10px 14px;font-size:14px}}
+</style>
+</head>
+<body>
+<a class="back" href="../">← All designs</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></symbol>
+  <symbol id="i-camera" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></symbol>
+  <symbol id="i-electrics" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 3 14h9l-1 8 10-12h-9z"/></symbol>
+  <symbol id="i-plumbing" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.7S6 9.5 6 14a6 6 0 0 0 12 0c0-4.5-6-11.3-6-11.3z"/></symbol>
+  <symbol id="i-carpentry" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 12 6.5 20.5a2.1 2.1 0 0 1-3-3L12 9"/><path d="m17.6 15 4.4-4.4L15 3.6 10.6 8z"/></symbol>
+  <symbol id="i-mounting" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></symbol>
+  <symbol id="i-kitchen" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6l4 8H5z"/><path d="M3 11h18v3H3zM8 18h.01M12 18h.01M16 18h.01"/></symbol>
+  <symbol id="i-odd" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.8-3.8a6 6 0 0 1-7.9 7.9l-6.9 6.9a2.1 2.1 0 0 1-3-3l6.9-6.9a6 6 0 0 1 7.9-7.9z"/></symbol>
+</svg>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#"><img src="https://handymangeorge.uk/images/HandymanGeorgelogo.png" alt="">Handyman George</a>
+    <nav class="links"><a href="#reviews">Reviews</a><a href="#services">Services</a><a href="#prices">Prices</a><a href="#about">About</a><a href="#areas">Areas</a></nav>
+    <a class="btn btn-primary" href="tel:+447526856614"><svg><use href="#i-phone"/></svg><span class="js-phone">07526 856614</span></a>
+  </div>
+</header>
+
+<section class="hero" style="padding-top:64px">
+  <div class="wrap">
+    <div>
+      <div class="eyebrow">Slough · Windsor · Maidenhead</div>
+      <h1>Paint your hall, build a wall, <em>George</em> is the one to call.</h1>
+      <p class="lead">Electrics, plumbing, carpentry and all the little jobs on your list. Most jobs take an hour to half a day — done properly, first time.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="tel:+447526856614"><svg><use href="#i-phone"/></svg>Call 07526 856614</a>
+        <a class="btn btn-ghost" href="https://wa.me/447526856614"><svg><use href="#i-camera"/></svg>WhatsApp a photo</a>
+      </div>
+      <div class="trust">
+        <span><span class="stars">★★★★★</span> Every Google review</span>
+        <span><svg><use href="#i-check"/></svg>Qualified electrician</span>
+        <span><svg><use href="#i-check"/></svg>Fully insured</span>
+      </div>
+    </div>
+    <div class="hero-photo">
+      <div class="frame"><img src="https://handymangeorge.uk/images/handyman-george.jpg" alt="George fitting a chandelier"></div>
+      <div class="float-badge"><b>22</b>five-star reviews</div>
+      <div class="float-quote"><span class="stars">★★★★★</span><br>“I can't praise George highly enough. I'd give him more stars if I could!”<small>Google review</small></div>
+    </div>
+  </div>
+</section>
+
+<section id="reviews">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><div class="eyebrow">What neighbours say</div><h2>Don't take George's word for it.</h2></div>
+      <div class="g-note"><span class="stars">★★★★★</span> Real reviews from Google, word for word</div>
+    </div>
+    <div class="masonry" id="rv"></div>
+    <div class="more"><button class="btn btn-ghost" id="moreBtn" style="background:none;cursor:pointer;font:inherit;font-weight:700">Read all reviews</button></div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><div class="eyebrow">What George fixes</div><h2>If it's broken, wobbly or not done yet — it's probably on here.</h2></div>
+    </div>
+    <div class="svc-grid" id="svc"></div>
+    <p class="svc-foot">Not sure if it's a job for George? Send a photo on WhatsApp and ask.</p>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head"><div><div class="eyebrow">How it works</div><h2>Three steps. No fuss.</h2></div></div>
+    <div class="how">
+      <div class="step"><h3>Call or text</h3><p>Ring 07526 856614. If George is up a ladder, send a quick text and he'll call you back as soon as he can.</p></div>
+      <div class="step"><h3>Send a photo</h3><p>Snap the job and WhatsApp it over. George can tell you what it needs and roughly what it'll cost.</p></div>
+      <div class="step"><h3>Job done</h3><p>George turns up when he says, explains what he's doing, and you pay once it's finished.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="prices" style="padding-top:0">
+  <div class="wrap two">
+    <div class="card">
+      <div class="eyebrow">Straight answers</div>
+      <h2>Prices</h2>
+      <div id="pr"></div>
+      <p class="fine">Most jobs are priced individually — send a photo for a guide. Cash for first-time customers, or bank transfer while George is on site. Parking needs to be close to the job.</p>
+    </div>
+    <div class="card about" id="about">
+      <div class="eyebrow">Meet George</div>
+      <h2>Learned it all the hard way.</h2>
+      <div class="about-img"><img src="https://handymangeorge.uk/images/wooden-fireplace.jpg" alt="A fireplace surround George built from scratch" style="object-position:50% 25%"></div>
+      <p>George grew up in Slovakia, where you fixed your own house because nobody else would. He studied electrics, electronics and mechanics, and came to the UK in 2005.</p>
+      <p>He taught himself carpentry and plumbing, qualified as an electrician (City &amp; Guilds 2382), and spent years working alongside an architect before starting out on his own.</p>
+      <p>Now based in Burnham with his family, he focuses on the short jobs — an hour or two, up to a day — and doing them right.</p>
+    </div>
+  </div>
+</section>
+
+<section id="areas" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head"><div><div class="eyebrow">Where George works</div><h2>About 10 miles around Burnham.</h2></div></div>
+    <div class="chips" id="ar"></div>
+  </div>
+</section>
+
+<section class="final">
+  <div class="wrap">
+    <h2>Got a job that needs doing?</h2>
+    <a class="num" href="tel:+447526856614">07526 856614</a>
+    <p>Call, text, or WhatsApp a photo. If George doesn't pick up, he's probably mid-job — leave a text and he'll ring you back.</p>
+    <div class="cta-row">
+      <a class="btn btn-dark" href="tel:+447526856614"><svg><use href="#i-phone"/></svg>Call George</a>
+      <a class="btn btn-ghost" href="https://wa.me/447526856614"><svg><use href="#i-camera"/></svg>WhatsApp a photo</a>
+      <a class="btn btn-ghost" href="mailto:g_palko@yahoo.co.uk">Email</a>
+    </div>
+  </div>
+</section>
+
+<footer><div class="wrap"><span>© Handyman George · Burnham, Bucks</span><span>Qualified electrician · Fully insured</span></div></footer>
+
+<div class="callbar">
+  <a class="c" href="tel:+447526856614"><svg><use href="#i-phone"/></svg>Call George</a>
+  <a class="w" href="https://wa.me/447526856614"><svg><use href="#i-camera"/></svg>WhatsApp</a>
+</div>
+
+<script src="../assets/content.js"></script>
+<script>
+  const G = window.GEORGE, esc = s => s.replace(/[&<>]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+  const SHOW = 8;
+  const cards = G.reviews.map((r, i) =>
+    `<article class="review${i===2?' hl':''}${i>=SHOW?' hidden':''}"><div class="stars">★★★★★</div><h3>${esc(r.short)}</h3><p>${esc(r.text)}</p><span class="tag">${esc(r.tag)}</span></article>`);
+  cards.splice(4, 0, `<article class="review acro"><div class="stars">★★★★★</div><h3 style="color:#fff">One customer spelled it out:</h3><ul>${G.acrostic.map(([l,t])=>`<li><b>${l}</b>${t}</li>`).join('')}</ul><span class="tag">Google review</span></article>`);
+  document.getElementById('rv').innerHTML = cards.join('');
+  const btn = document.getElementById('moreBtn');
+  btn.textContent = `Read all ${G.reviews.length + 1} reviews`;
+  btn.onclick = () => { document.querySelectorAll('.review.hidden').forEach(e => e.classList.remove('hidden')); btn.parentElement.remove(); };
+
+  document.getElementById('svc').innerHTML = G.services.map(s =>
+    `<div class="svc"><div class="ic"><svg><use href="#i-${s.key}"/></svg></div><h3>${s.name}</h3><div class="note">${s.note}</div><ul>${s.items.map(i=>`<li>${i}</li>`).join('')}</ul></div>`).join('');
+  document.getElementById('pr').innerHTML = G.prices.map(p =>
+    `<div class="price-row"><span>${p.what}</span><span class="p">${p.price}${p.per?`<small>${p.per}</small>`:''}</span></div>`).join('');
+  document.getElementById('ar').innerHTML = G.areas.map(a =>
+    `<span class="chip${G.areasMain.includes(a)?' main':''}">${a}</span>`).join('');
+</script>
+</body>
+</html>
