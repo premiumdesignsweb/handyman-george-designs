@@ -281,7 +281,7 @@
         <a class="btn btn-ghost" href="https://wa.me/447526856614"><svg><use href="#i-camera"/></svg>WhatsApp a photo</a>
       </div>
       <div class="trust">
-        <span><span class="stars">★★★★★</span> Every one of my Google reviews</span>
+        <span><span class="stars">★★★★★</span> 88 five-star Google reviews</span>
         <span><svg><use href="#i-check"/></svg>City &amp; Guilds electrician</span>
         <span><svg><use href="#i-check"/></svg>Fully insured</span>
         <span><svg><use href="#i-check"/></svg>All work guaranteed</span>
@@ -289,7 +289,7 @@
     </div>
     <div class="hero-photo">
       <div class="frame"><img src="https://handymangeorge.uk/images/handyman-george.jpg" alt="George fitting a chandelier"></div>
-      <div class="float-badge"><b id="rvCount">25</b>five-star reviews</div>
+      <div class="float-badge"><b>88</b>five-star Google reviews</div>
       <div class="float-quote"><span class="stars">★★★★★</span><br>“I can't praise George highly enough. I'd give him more stars if I could!”<small>Google review</small></div>
     </div>
   </div>
@@ -298,11 +298,11 @@
 <section id="reviews">
   <div class="wrap">
     <div class="sec-head">
-      <div><div class="eyebrow">What my customers say</div><h2>Don't just take my word for it.</h2></div>
-      <div class="g-note"><span class="stars">★★★★★</span> My real Google reviews, word for word</div>
+      <div><div class="eyebrow">88 five-star reviews on Google</div><h2>Don't just take my word for it.</h2></div>
+      <div class="g-note"><span class="stars">★★★★★</span> A few of them, word for word</div>
     </div>
     <div class="masonry" id="rv"></div>
-    <div class="more"><button class="btn btn-ghost" id="moreBtn">Read all reviews</button></div>
+    <div class="more"><button class="btn btn-ghost" id="moreBtn">Read more reviews</button></div>
   </div>
 </section>
 
@@ -648,9 +648,8 @@
     `<article class="review${i===2?' hl':''}${i>=SHOW?' hidden':''}"><div class="stars">★★★★★</div><h3>${esc(r.short)}</h3><p>${esc(r.text)}</p><span class="tag">${esc(r.tag)}</span></article>`);
   cards.splice(4, 0, `<article class="review acro"><div class="stars">★★★★★</div><h3 style="color:#fff">One customer spelled it out:</h3><ul>${G.acrostic.map(([l,t])=>`<li><b>${l}</b>${t}</li>`).join('')}</ul><span class="tag">Google review</span></article>`);
   document.getElementById('rv').innerHTML = cards.join('');
-  document.getElementById('rvCount').textContent = total;
   const btn = document.getElementById('moreBtn');
-  btn.textContent = `Read all ${total} reviews`;
+  btn.textContent = `Read ${total - SHOW - 1} more reviews`;
   btn.onclick = () => { document.querySelectorAll('.review.hidden').forEach(e => e.classList.remove('hidden')); btn.parentElement.remove(); };
 
   // areas
